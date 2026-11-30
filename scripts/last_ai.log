@@ -1,4 +1,4 @@
-ISW raw 128705 B, text 30689 znaků; ukázka: 'ry 2026 but failed to meet recruitment quotas despite promising extensive social benefits to students and coercing students to sign MoD contracts. [7] The overall Russian recruitment rate has struggled throughout 2026, and the Russian MoD likely faced even more challenges recruiting specialists such'
+ISW raw 128706 B, text 30689 znaků; ukázka: 'ry 2026 but failed to meet recruitment quotas despite promising extensive social benefits to students and coercing students to sign MoD contracts. [7] The overall Russian recruitment rate has struggled throughout 2026, and the Russian MoD likely faced even more challenges recruiting specialists such'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
