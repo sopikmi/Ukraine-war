@@ -1,4 +1,13 @@
-ISW raw 132484 B, text 26502 znaků; ukázka: 'cision to abruptly reverse its planned defensive deployment to the border with Kaliningrad gives the appearance of responding to the blatantly false Kremlin narrative of a European threat to Kaliningrad. European states should not allow Russian cognitive warfare efforts to shape deployments within t'
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-6-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-6-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-6-2026 HTTP Error 403: Forbidden
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-5-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-5-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-5-2026 HTTP Error 403: Forbidden
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-4-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-4-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-4-2026 HTTP Error 403: Forbidden
+ISW raw 126328 B, text 28542 znaků; ukázka: 'tion. [6] Ukrainian authorities subsequently temporarily suspended traffic along the dam in Kaniv. [7] Ukrainian Prime Minister Serhiy Koretskyi added that Russian forces struck oil, gas, and energy facilities in Volyn, Dnipropetrovsk, Kirovohrad, Mykolaiv, Odesa and Kharkiv oblasts. [8] Ukrainian o'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
