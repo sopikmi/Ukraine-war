@@ -1,4 +1,5 @@
-ISW raw 148704 B, text 46256 znaků; ukázka: 'il Secretary Sergey Shoigu, Moscow Mayor Sergei Sobyanin, Foreign Intelligence Service Director Sergei Naryshkin, and state nuclear energy company Rosatom Head Alexey Likhachev. [17] The Kremlin, including Putin and Medvedev, has consistently sought to present the September 2026 State Duma elections'
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-8-2026 HTTP Error 404: Not Found
+ISW raw 148611 B, text 46256 znaků; ukázka: 'il Secretary Sergey Shoigu, Moscow Mayor Sergei Sobyanin, Foreign Intelligence Service Director Sergei Naryshkin, and state nuclear energy company Rosatom Head Alexey Likhachev. [17] The Kremlin, including Putin and Medvedev, has consistently sought to present the September 2026 State Duma elections'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
