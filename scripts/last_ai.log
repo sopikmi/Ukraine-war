@@ -1,5 +1,4 @@
-GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-8-2026 HTTP Error 404: Not Found
-ISW raw 148611 B, text 46256 znaků; ukázka: 'il Secretary Sergey Shoigu, Moscow Mayor Sergei Sobyanin, Foreign Intelligence Service Director Sergei Naryshkin, and state nuclear energy company Rosatom Head Alexey Likhachev. [17] The Kremlin, including Putin and Medvedev, has consistently sought to present the September 2026 State Duma elections'
+ISW raw 128406 B, text 28982 znaků; ukázka: "ffe's December 5 comment that Putin receives “rosier assessments” of the war than the real situation reflects. [17] Peskov’s attempt to deflect from Ratcliffe’s statement indicates the Kremlin is aware of the discourse that Putin is disconnected from and ill-informed about the situation on the front"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
