@@ -1,4 +1,4 @@
-ISW raw 128406 B, text 28982 znaků; ukázka: "ffe's December 5 comment that Putin receives “rosier assessments” of the war than the real situation reflects. [17] Peskov’s attempt to deflect from Ratcliffe’s statement indicates the Kremlin is aware of the discourse that Putin is disconnected from and ill-informed about the situation on the front"
+ISW raw 129182 B, text 29047 znaků; ukázka: 'Deputy Defense Minister Lieutenant General Yunus-Bek Yevkurov stated on December 7 that Russian forces adapted their combat training system and facilities, assault operations, and combat formation structure to meet the demands of modern warfare and incorporated new tactical methods and techniques in'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
