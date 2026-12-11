@@ -1,4 +1,5 @@
-ISW raw 127246 B, text 28965 znaků; ukázka: 'Deputy Defense Minister Lieutenant General Yunus-Bek Yevkurov stated on December 7 that Russian forces adapted their combat training system and facilities, assault operations, and combat formation structure to meet the demands of modern warfare and incorporated new tactical methods and techniques in'
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-11-2026 HTTP Error 404: Not Found
+ISW raw 127247 B, text 28965 znaků; ukázka: 'Deputy Defense Minister Lieutenant General Yunus-Bek Yevkurov stated on December 7 that Russian forces adapted their combat training system and facilities, assault operations, and combat formation structure to meet the demands of modern warfare and incorporated new tactical methods and techniques in'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
