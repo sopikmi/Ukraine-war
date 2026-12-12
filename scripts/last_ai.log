@@ -1,5 +1,4 @@
-GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-12-2026 HTTP Error 404: Not Found
-ISW raw 149484 B, text 35095 znaků; ukázka: 'an integrate with existing UAV platforms, is resistant to communication channel interference, requires no ground infrastructure, and operates without the need for navigation systems. The Ukrainian Ministry of Defense reported on December 11 that Ukrainian forces executed combat and logistical operat'
+ISW raw 149482 B, text 35095 znaků; ukázka: 'an integrate with existing UAV platforms, is resistant to communication channel interference, requires no ground infrastructure, and operates without the need for navigation systems. The Ukrainian Ministry of Defense reported on December 11 that Ukrainian forces executed combat and logistical operat'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
