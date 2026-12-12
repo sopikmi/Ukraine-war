@@ -1,4 +1,5 @@
-ISW raw 167503 B, text 39061 znaků; ukázka: 'without drawing attention to the growing number of Russian casualties and the mounting financial burden of his protracted war. A moderator of the Direct Line press conference noted that they received a large number of questions from servicemembers and their families about issues with their promised '
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-12-2026 HTTP Error 404: Not Found
+ISW raw 149484 B, text 35095 znaků; ukázka: 'an integrate with existing UAV platforms, is resistant to communication channel interference, requires no ground infrastructure, and operates without the need for navigation systems. The Ukrainian Ministry of Defense reported on December 11 that Ukrainian forces executed combat and logistical operat'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
