@@ -1,4 +1,5 @@
-ISW raw 149482 B, text 35095 znaků; ukázka: 'an integrate with existing UAV platforms, is resistant to communication channel interference, requires no ground infrastructure, and operates without the need for navigation systems. The Ukrainian Ministry of Defense reported on December 11 that Ukrainian forces executed combat and logistical operat'
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-13-2026 HTTP Error 404: Not Found
+ISW raw 143588 B, text 34188 znaků; ukázka: 'ower Plant in Zaporizhzhia City overnight on December 11 to 12. [12] The VKS’s intensified glide bomb strikes aim to set conditions for urban infiltrations and infantry advances by interdicting Ukrainian logistics, reducing civilian buildings to rubble for cover and concealment, and forcing Ukrainia'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
