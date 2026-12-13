@@ -1,3 +1,28 @@
-HTTP 403 https://www.criticalthreats.org/analysis – pokus 1/3, zkusím znovu
-HTTP 403 https://www.criticalthreats.org/analysis – pokus 2/3, zkusím znovu
-ISW nejde načíst ( HTTP Error 403: Forbidden ) – dnešní SITREP už je hotový, beze změny.
+ISW raw 143590 B, text 34188 znaků; ukázka: 'ower Plant in Zaporizhzhia City overnight on December 11 to 12. [12] The VKS’s intensified glide bomb strikes aim to set conditions for urban infiltrations and infantry advances by interdicting Ukrainian logistics, reducing civilian buildings to rubble for cover and concealment, and forcing Ukrainia'
+Traceback (most recent call last):
+  File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
+    main()
+  File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 111, in main
+    frag = claude(SYSTEM.replace("{DATUM}", datum), user)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 29, in claude
+    with urllib.request.urlopen(req, timeout=300) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: Unauthorized
