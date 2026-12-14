@@ -1,5 +1,4 @@
-GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-14-2026 HTTP Error 404: Not Found
-ISW raw 143587 B, text 34188 znaků; ukázka: 'ower Plant in Zaporizhzhia City overnight on December 11 to 12. [12] The VKS’s intensified glide bomb strikes aim to set conditions for urban infiltrations and infantry advances by interdicting Ukrainian logistics, reducing civilian buildings to rubble for cover and concealment, and forcing Ukrainia'
+ISW raw 125573 B, text 23947 znaků; ukázka: "ing of these two separate but related narratives – that Russia is planning a long-term military buildup in Kaliningrad Oblast and its historical nuclear saber-rattling efforts – to achieve its intended informational effects against the West, where Moscow's prior nuclear saber-rattling efforts have f"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
