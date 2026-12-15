@@ -1,4 +1,4 @@
-ISW raw 123742 B, text 23865 znaků; ukázka: "ing of these two separate but related narratives – that Russia is planning a long-term military buildup in Kaliningrad Oblast and its historical nuclear saber-rattling efforts – to achieve its intended informational effects against the West, where Moscow's prior nuclear saber-rattling efforts have f"
+ISW raw 138508 B, text 31374 znaků; ukázka: "t group of pro-Kremlin Russian milbloggers several times since becoming defense minister in 2024, raising the profile of loyal milbloggers. [20] Belousov's meeting with milbloggers comes against the backdrop of recent harsh criticism from prominent Russian propagandist Vladimir Solovyov of Russian m"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
