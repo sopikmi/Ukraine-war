@@ -1,4 +1,5 @@
-ISW raw 138508 B, text 31374 znaků; ukázka: "t group of pro-Kremlin Russian milbloggers several times since becoming defense minister in 2024, raising the profile of loyal milbloggers. [20] Belousov's meeting with milbloggers comes against the backdrop of recent harsh criticism from prominent Russian propagandist Vladimir Solovyov of Russian m"
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-16-2026 HTTP Error 404: Not Found
+ISW raw 138509 B, text 31374 znaků; ukázka: "t group of pro-Kremlin Russian milbloggers several times since becoming defense minister in 2024, raising the profile of loyal milbloggers. [20] Belousov's meeting with milbloggers comes against the backdrop of recent harsh criticism from prominent Russian propagandist Vladimir Solovyov of Russian m"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
