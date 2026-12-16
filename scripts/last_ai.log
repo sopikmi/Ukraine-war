@@ -1,5 +1,5 @@
 GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-16-2026 HTTP Error 404: Not Found
-ISW raw 134458 B, text 26518 znaků; ukázka: 'liningrad Oblast over continuing offensive operations in certain parts of Ukraine. ISW has not independently observed a significant Russian redeployment to Kaliningrad Oblast or the deprioritization of sectors in northern Ukraine. Russian forces are developing modified Geran-5 strike drone variants '
+ISW raw 134455 B, text 26518 znaků; ukázka: 'liningrad Oblast over continuing offensive operations in certain parts of Ukraine. ISW has not independently observed a significant Russian redeployment to Kaliningrad Oblast or the deprioritization of sectors in northern Ukraine. Russian forces are developing modified Geran-5 strike drone variants '
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
