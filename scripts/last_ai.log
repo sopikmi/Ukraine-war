@@ -1,4 +1,4 @@
-ISW raw 134456 B, text 26518 znaků; ukázka: 'liningrad Oblast over continuing offensive operations in certain parts of Ukraine. ISW has not independently observed a significant Russian redeployment to Kaliningrad Oblast or the deprioritization of sectors in northern Ukraine. Russian forces are developing modified Geran-5 strike drone variants '
+ISW raw 152536 B, text 35152 znaků; ukázka: 's that Ukrainian strikes against Russia’s energy infrastructure have had on the Russian oil and gas industry and the wider Russian economy. [20] Russian officials’ tacit omission of statistics about Russia’s oil and gas revenue further indicates that the Russian government is attempting to present a'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
