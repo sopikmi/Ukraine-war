@@ -31,6 +31,12 @@ Proto NIKDY nefetchuj adresu, kterou jsi neviděl ve výsledku WebSearch nebo v 
   vychází zhruba jednou týdně, obvykle 2–3 dny po konci sledovaného týdne). Každý den jedním WebSearch zjisti, zda vyšlo
   nové vydání (např. `jominiofthewest substack Week <N> <měsíc> <rok>`); adresu ber jen z vyhledávání/odkazu. Pokud nové
   vydání nenajdeš, ponech v bloku poslední známé vydání včetně mapy (převezmi ho z předchozího DAILY). Viz blok `jomini-weekly` níže.
+- **valka.online – „Analýza N. dne ruské invaze na Ukrajinu DD.MM.RRRR“** (česká denní analýza, Kolektiv valka.online,
+  vydavatel Jan Tofl; přehled: `valka.online/category/aktualni-konflikty/valka-na-ukrajine-denni-analyzy/`). Vychází večer,
+  takže ráno ber analýzu z předchozího dne (adresu z vyhledávání nebo z přehledu). Hodí se pro detaily fronty podle směrů,
+  geolokace a evropskou pomoc; uváděj ji ve zdrojích. Mapu z ní vlož jen tehdy, když je aktuální (popisek/datum stavu
+  nejvýš ~7 dní staré): jako `<figure>` s obrázkem odkazovaným z valka.online (nestahovat), popiskem se stavem k datu,
+  „© valka.online“ a odkazem na analýzu. Pozor: analýzy často přebírají starou mapu (např. „stav 24. května 2026“) – takovou nevkládej.
 - **Východní křídlo NATO**: jen pokud se ten den stalo něco podstatného (narušení vzdušného prostoru, drony, sabotáže, nasazení jednotek).
 - Oryx / Russia Matters / think-tanky jen když vyšla nová data.
 
