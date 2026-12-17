@@ -30,7 +30,7 @@ Proto NIKDY nefetchuj adresu, kterou jsi neviděl ve výsledku WebSearch nebo v 
   mapový list RED HORIZON „Ukrainian Theatre of Military Action (TVD)“; Substack `jominiofthewest.substack.com`, zdarma,
   vychází zhruba jednou týdně, obvykle 2–3 dny po konci sledovaného týdne). Každý den jedním WebSearch zjisti, zda vyšlo
   nové vydání (např. `jominiofthewest substack Week <N> <měsíc> <rok>`); adresu ber jen z vyhledávání/odkazu. Pokud nové
-  vydání nenajdeš, ponech v bloku poslední známé vydání (převezmi ho z předchozího DAILY). Viz blok `jomini-weekly` níže.
+  vydání nenajdeš, ponech v bloku poslední známé vydání včetně mapy (převezmi ho z předchozího DAILY). Viz blok `jomini-weekly` níže.
 - **Východní křídlo NATO**: jen pokud se ten den stalo něco podstatného (narušení vzdušného prostoru, drony, sabotáže, nasazení jednotek).
 - Oryx / Russia Matters / think-tanky jen když vyšla nová data.
 
@@ -83,7 +83,10 @@ se zdrojovým odkazem. V pochybnostech to nech být a jen to zmiň v denním tex
       </div>
       <figcaption class="small">Interaktivní mapa: Institute for the Study of War a AEI Critical Threats Project (aktualizuje ISW). <a href="https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375" target="_blank">Otevřít na celou obrazovku</a> · <a href="URL_DNESNIHO_HODNOCENI_ISW" target="_blank">dnešní hodnocení ISW se statickou mapou</a>.</figcaption>
     </figure>
-<div class="callout jomini-weekly" style="margin:16px 0;"><b>Týdenní mapa fronty – Jomini of the West / Janus Project (týden N, D.–D. M. RRRR):</b> 1–3 věty z vydání: čistá týdenní změna území (km²), počet střetů, poměr sil, hlavní úsudek s pravděpodobností. Mapa (© Janus Project Global Analysis) se zobrazuje přes oficiální vložení autorova profilu na X níže; v originále: <a href="URL_VYDANI" target="_blank">Jomini of the West – týden N</a>. <div class="jomini-embed" style="margin-top:12px;max-width:600px;"><a class="twitter-timeline" data-height="900" data-dnt="true" data-chrome="noheader nofooter" href="https://twitter.com/JominiW">Mapy a týdenní hodnocení od @JominiW na X</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></div></div>
+<figure class="jomini-weekly" style="margin:20px 0;">
+      <a href="URL_VYDANI" target="_blank"><img src="URL_OBRAZKU_MAP_1" alt="Mapa: situace na ukrajinském válčišti (TVD), D.–D. M. RRRR – Jomini of the West / Janus Project Global Analysis" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(128,128,128,.25);"></a>
+      <figcaption class="small"><b>Týdenní mapa fronty, týden N (D.–D. M. RRRR):</b> Ivan Torres, Janus Project Global Analysis / <a href="URL_VYDANI" target="_blank">Jomini of the West – „Titulek vydání“</a> (datum vydání), © Janus Project Global Analysis, LLC; klepnutím otevřete článek s mapou v plném rozlišení. 1–3 věty z vydání: zisk/ztráta/čistá změna území (km²) celkem i podle strategických směrů, počet střetů, poměr formací, hlavní úsudek s pravděpodobností.</figcaption>
+    </figure>
 <h3>Fronta</h3>
 <p>Souvislý odstavec: kde se bojovalo, ověřené posuny (podle ISW), hlavní směry.</p>
 <h3>Údery a protivzdušná obrana</h3>
@@ -103,8 +106,10 @@ Odkazy vždy `target="_blank"`.
 - Místo toho vždy vlož blok `<figure class="isw-map">` z formátu výše: interaktivní mapu ISW (iframe ArcGIS StoryMaps, adresa je stálá a ISW ji sám aktualizuje)
   a v popisku odkaz na dnešní hodnocení ISW (URL_DNESNIHO_HODNOCENI_ISW = adresa hodnocení na criticalthreats.org, ze kterého jsi čerpal).
 - Nic z map nekopíruj do repozitáře – autorská práva má ISW.
-- Totéž platí pro týdenní mapu Jomini of the West / Janus Project: obrázek nevkládej ani nehotlinkuj (substackcdn),
-  jen blok `jomini-weekly` s odkazem, čísly z textu vydání (doslovná citace při WebFetch) a oficiálním embedem profilu @JominiW z X (widget `twitter-timeline`, vždy ho ponech).
+- Výjimka (na Michalovo výslovné přání): týdenní mapu Jomini of the West / Janus Project VKLÁDEJ jako obrázek – blok
+  `jomini-weekly` výše. `URL_OBRAZKU_MAP_1` = přesná adresa obrázku substackcdn.com nad popiskem „Map 1: Situation,
+  Ukrainian Theater of Military Action (TVD) …“ v nejnovějším vydání (vyžádej si ji při WebFetch doslova, nesestavuj ji).
+  Obrázek jen odkazuj (hotlink), nestahuj ho do repozitáře; vždy uveď autora, © a odkaz na vydání.
 
 ## Archiv
 - Každý den vytvoř soubor `sitrep/RRRR-MM-DD.html` podle šablony `sitrep/_template.html`
