@@ -83,7 +83,7 @@ se zdrojovým odkazem. V pochybnostech to nech být a jen to zmiň v denním tex
       </div>
       <figcaption class="small">Interaktivní mapa: Institute for the Study of War a AEI Critical Threats Project (aktualizuje ISW). <a href="https://storymaps.arcgis.com/stories/36a7f6a6f5a9448496de641cf64bd375" target="_blank">Otevřít na celou obrazovku</a> · <a href="URL_DNESNIHO_HODNOCENI_ISW" target="_blank">dnešní hodnocení ISW se statickou mapou</a>.</figcaption>
     </figure>
-<div class="callout jomini-weekly" style="margin:16px 0;"><b>Týdenní mapa fronty – Jomini of the West / Janus Project (týden N, D.–D. M. RRRR):</b> 1–3 věty z vydání: čistá týdenní změna území (km²), počet střetů, poměr sil, hlavní úsudek s pravděpodobností. Mapu nevkládáme, je chráněna autorským právem (© Janus Project Global Analysis), otevřete ji v originále: <a href="URL_VYDANI" target="_blank">Jomini of the West – týden N</a>.</div>
+<div class="callout jomini-weekly" style="margin:16px 0;"><b>Týdenní mapa fronty – Jomini of the West / Janus Project (týden N, D.–D. M. RRRR):</b> 1–3 věty z vydání: čistá týdenní změna území (km²), počet střetů, poměr sil, hlavní úsudek s pravděpodobností. Mapa (© Janus Project Global Analysis) se zobrazuje přes oficiální vložení autorova profilu na X níže; v originále: <a href="URL_VYDANI" target="_blank">Jomini of the West – týden N</a>. <div class="jomini-embed" style="margin-top:12px;max-width:600px;"><a class="twitter-timeline" data-height="900" data-dnt="true" data-chrome="noheader nofooter" href="https://twitter.com/JominiW">Mapy a týdenní hodnocení od @JominiW na X</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></div></div>
 <h3>Fronta</h3>
 <p>Souvislý odstavec: kde se bojovalo, ověřené posuny (podle ISW), hlavní směry.</p>
 <h3>Údery a protivzdušná obrana</h3>
@@ -104,7 +104,7 @@ Odkazy vždy `target="_blank"`.
   a v popisku odkaz na dnešní hodnocení ISW (URL_DNESNIHO_HODNOCENI_ISW = adresa hodnocení na criticalthreats.org, ze kterého jsi čerpal).
 - Nic z map nekopíruj do repozitáře – autorská práva má ISW.
 - Totéž platí pro týdenní mapu Jomini of the West / Janus Project: obrázek nevkládej ani nehotlinkuj (substackcdn),
-  jen blok `jomini-weekly` s odkazem a čísly z textu vydání (doslovná citace při WebFetch).
+  jen blok `jomini-weekly` s odkazem, čísly z textu vydání (doslovná citace při WebFetch) a oficiálním embedem profilu @JominiW z X (widget `twitter-timeline`, vždy ho ponech).
 
 ## Archiv
 - Každý den vytvoř soubor `sitrep/RRRR-MM-DD.html` podle šablony `sitrep/_template.html`
