@@ -47,6 +47,11 @@ v čitelné podobě (články, které je citují, přepisy, zrcadla):
 - **Majakovsk73** (X, @Majakovsk73) – mapy a posuny fronty.
 - **Clément Molin** (X) – francouzský analytik, mapy a souhrny fronty.
 - **Denys Davydov** (YouTube) – denní videoshrnutí bývalého ukrajinského pilota.
+**Mapy z X (na Michalovo přání):** pod mapy ISW/Jomini patří blok `<div class="x-maps">` (vzor je v aktuálním DAILY v index.html):
+oficiální embed nejnovějšího příspěvku Clémenta Molina s mapou (`<blockquote class="twitter-tweet">` s adresou
+`x.com/clement_molin/status/<id>`) a profil @Majakovsk73 (`<a class="twitter-timeline">`), plus jeden `widgets.js`.
+Adresu nového příspěvku ber jen z výsledku WebSearch (např. `Clément Molin on X map front <měsíc> <rok>`); když nic
+novějšího nenajdeš, převezmi blok beze změny z předchozího DAILY. Obsah příspěvků nevidíš, proto z nich nic necituj.
 Když nic čitelného nenajdeš, prostě je přeskoč – nevymýšlej, co v příspěvcích nebo videích „asi“ zaznělo.
 Když je najdeš, uveď je ve zdrojích denního sitrepu a u tvrzení, která potvrzuje jen jeden z nich, to napiš.
 
