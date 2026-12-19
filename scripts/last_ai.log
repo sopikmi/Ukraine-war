@@ -1,4 +1,4 @@
-ISW raw 128389 B, text 30493 znaků; ukázka: 'Russian infrastructure. [9] Even Belousov’s claim that some of the largest Ukrainian strike packages include 1,500 drones in one day suggests that 150 Ukrainian drones can successfully penetrate Russian air defense. Ukrainian forces also maintain a high interception rate when defending against Russi'
+ISW raw 158116 B, text 40036 znaků; ukázka: "range strike campaign. [xxxi] The Kremlin's efforts to curb rising inflation have thus far failed. The Russian Central Bank announced on December 18 that Russia’s seasonally adjusted price growth rose from 8 percent year-on-year in the third quarter of 2026 to 9.2 percent in October and November 202"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
