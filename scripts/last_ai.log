@@ -1,4 +1,4 @@
-ISW raw 142442 B, text 32068 znaků; ukázka: 'an officials have not announced the cause of the explosion or any actors involved, but have not ruled out the possibility of sabotage. [24] Acting Serbian President Aleksandar Cupic stated on December 19 that Serbia is seeking the assistance of international investigators to determine the cause of t'
+ISW raw 144366 B, text 32150 znaků; ukázka: 'an officials have not announced the cause of the explosion or any actors involved, but have not ruled out the possibility of sabotage. [24] Acting Serbian President Aleksandar Cupic stated on December 19 that Serbia is seeking the assistance of international investigators to determine the cause of t'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
