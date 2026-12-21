@@ -1,4 +1,4 @@
-ISW raw 128525 B, text 33364 znaků; ukázka: ' Authority stated that the Panama-flagged Oris Sofi chemical tanker caught fire six nautical miles (around 11.1 kilometers) south of the Sulina Canal (one nautical mile outside Romania’s territorial waters) during the day on December 18. Automatic identification system (AIS) data indicates that the '
+ISW raw 142442 B, text 32068 znaků; ukázka: 'an officials have not announced the cause of the explosion or any actors involved, but have not ruled out the possibility of sabotage. [24] Acting Serbian President Aleksandar Cupic stated on December 19 that Serbia is seeking the assistance of international investigators to determine the cause of t'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
