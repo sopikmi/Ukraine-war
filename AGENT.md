@@ -47,6 +47,9 @@ v čitelné podobě (články, které je citují, přepisy, zrcadla):
 - **Majakovsk73** (X, @Majakovsk73) – mapy a posuny fronty.
 - **Clément Molin** (X) – francouzský analytik, mapy a souhrny fronty.
 - **Denys Davydov** (YouTube) – denní videoshrnutí bývalého ukrajinského pilota.
+- **Black Bird Group** (X @Black_BirdGroup, Bluesky blackbirdgroup.bsky.social) – finská OSINT skupina, geolokace,
+  mapy fronty a bilance územních změn. Hledej např. `Black Bird Group Ukraine <měsíc> <rok>`; čitelné bývají
+  vlákna přes threadreaderapp.com nebo články, které je citují (bsky.app lze zkusit načíst přes WebFetch, jen adresu z vyhledávání).
 **Mapy z X (na Michalovo přání):** pod mapy ISW/Jomini patří blok `<div class="x-maps">` (vzor je v aktuálním DAILY v index.html):
 oficiální embed nejnovějšího příspěvku Clémenta Molina s mapou (`<blockquote class="twitter-tweet">` s adresou
 `x.com/clement_molin/status/<id>`) a profil @Majakovsk73 (`<a class="twitter-timeline">`), plus jeden `widgets.js`.
