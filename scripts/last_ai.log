@@ -1,4 +1,4 @@
-ISW raw 150969 B, text 39166 znaků; ukázka: 'ary target. [31] Ukrainian defense company and FP-7’s designer Fire Point reported that the missile struck the command post and deployment site of an unspecified Russian drone unit in occupied Kherson Oblast. [32] A prominent Ukrainian open-source intelligence (OSINT) channel reported that FP-7 miss'
+ISW raw 149584 B, text 41385 znaků; ukázka: 'ainian defenses near Novodanylivka and approach western Mala Tokmachka, where dismounted infantry could leverage the Christmas ceasefire to consolidate their positions and receive supplies. The establishment of Russian positions in western Mala Tokmachka would allow Russian forces to significantly c'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
