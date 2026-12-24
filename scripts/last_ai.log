@@ -1,3 +1,12 @@
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-24-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-24-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-24-2026 HTTP Error 403: Forbidden
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-23-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-23-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-23-2026 HTTP Error 403: Forbidden
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-22-2026 – pokus 1/3, zkusím znovu
+HTTP 403 https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-22-2026 – pokus 2/3, zkusím znovu
+GS fetch failed https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-22-2026 HTTP Error 403: Forbidden
 ISW raw 149584 B, text 41385 znaků; ukázka: 'ainian defenses near Novodanylivka and approach western Mala Tokmachka, where dismounted infantry could leverage the Christmas ceasefire to consolidate their positions and receive supplies. The establishment of Russian positions in western Mala Tokmachka would allow Russian forces to significantly c'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
