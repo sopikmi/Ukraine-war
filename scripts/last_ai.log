@@ -1,4 +1,4 @@
-ISW raw 149585 B, text 41385 znaků; ukázka: 'ainian defenses near Novodanylivka and approach western Mala Tokmachka, where dismounted infantry could leverage the Christmas ceasefire to consolidate their positions and receive supplies. The establishment of Russian positions in western Mala Tokmachka would allow Russian forces to significantly c'
+ISW raw 143107 B, text 32076 znaků; ukázka: 'at Russian forces operating in the Sumy and Kharkiv directions would soon be able to press Ukrainian forces in Donetsk Oblast from the north. Russian forces in Kharkiv Oblast have suffered notable setbacks along the border and in the vicinity of Kupyansk — setbacks that Putin has never acknowledged '
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
