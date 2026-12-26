@@ -1,4 +1,4 @@
-ISW raw 143108 B, text 32076 znaků; ukázka: 'at Russian forces operating in the Sumy and Kharkiv directions would soon be able to press Ukrainian forces in Donetsk Oblast from the north. Russian forces in Kharkiv Oblast have suffered notable setbacks along the border and in the vicinity of Kupyansk — setbacks that Putin has never acknowledged '
+ISW raw 143105 B, text 32076 znaků; ukázka: 'at Russian forces operating in the Sumy and Kharkiv directions would soon be able to press Ukrainian forces in Donetsk Oblast from the north. Russian forces in Kharkiv Oblast have suffered notable setbacks along the border and in the vicinity of Kupyansk — setbacks that Putin has never acknowledged '
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
