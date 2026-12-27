@@ -1,4 +1,4 @@
-ISW raw 143105 B, text 32076 znaků; ukázka: 'at Russian forces operating in the Sumy and Kharkiv directions would soon be able to press Ukrainian forces in Donetsk Oblast from the north. Russian forces in Kharkiv Oblast have suffered notable setbacks along the border and in the vicinity of Kupyansk — setbacks that Putin has never acknowledged '
+ISW raw 169218 B, text 45960 znaků; ukázka: 'ian forces up to the Zherebets River and disrupting Russian plans to encircle Donetsk Oblast from the northeast in the Lyman direction and southwest in the Dobropillya direction. [33] Ukraine’s Operation Vivaldi and Ukrainian counterattacks in the Kupyansk direction have also significantly degraded '
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
