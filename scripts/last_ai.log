@@ -1,4 +1,4 @@
-ISW raw 126754 B, text 28633 znaků; ukázka: "cruise missiles and glide bombs. [4] Strikes against the supply chain to produce Russian missiles are necessary to offset Ukraine's shortage of air defense systems and interceptors. Russian forces continued their higher tempo of heavy transport flights into Kaliningrad Oblast throughout December 202"
+ISW raw 126755 B, text 28633 znaků; ukázka: "cruise missiles and glide bombs. [4] Strikes against the supply chain to produce Russian missiles are necessary to offset Ukraine's shortage of air defense systems and interceptors. Russian forces continued their higher tempo of heavy transport flights into Kaliningrad Oblast throughout December 202"
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
