@@ -1,4 +1,4 @@
-ISW raw 160465 B, text 40234 znaků; ukázka: 'r Ukrainian brigade credited the Ukrainian 253rd Arey Regiment with capturing Russian personnel near a gas pipeline in early October 2026. [25] A Ukrainian brigade operating in western Zaporizhia Oblast first reported taking prisoners from a Russian sabotage group that attempted to use a gas pipelin'
+ISW raw 129406 B, text 28983 znaků; ukázka: 'from receiving signals from the satellite at a different frequency range. The Ukrainian 7th Air Assault Corps similarly stated on December 28 that Ukrainian forces in the Hulyaipole direction reported that Russian forces are employing new EW tactics that disrupt the operation of Starshield terminals'
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
