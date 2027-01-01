@@ -1,4 +1,4 @@
-ISW raw 119467 B, text 23525 znaků; ukázka: 't would prevent Russian forces from regularly conducting their devastating long-range strikes against Ukraine so long as Putin believes that his theory of victory stands. Putin’s commitment to his latest theory of victory underscores Ukraine’s need for additional Western-made air defense systems to '
+ISW raw 225146 B, text 58513 znaků; ukázka: "sful mechanized assaults in the late Fall and early Winter 2026 showed that Russian forces had not developed the tactics and procedures required to set conditions for successful assaults. Ukraine's strict use of OPSEC and the Russian military's internal problems with false reporting up the chain of "
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
