@@ -1,4 +1,4 @@
-ISW raw 225147 B, text 58513 znaků; ukázka: "sful mechanized assaults in the late Fall and early Winter 2026 showed that Russian forces had not developed the tactics and procedures required to set conditions for successful assaults. Ukraine's strict use of OPSEC and the Russian military's internal problems with false reporting up the chain of "
+ISW raw 225144 B, text 58513 znaků; ukázka: "sful mechanized assaults in the late Fall and early Winter 2026 showed that Russian forces had not developed the tactics and procedures required to set conditions for successful assaults. Ukraine's strict use of OPSEC and the Russian military's internal problems with false reporting up the chain of "
 Traceback (most recent call last):
   File "/home/runner/work/Ukraine-war/Ukraine-war/scripts/ai_daily.py", line 146, in <module>
     main()
